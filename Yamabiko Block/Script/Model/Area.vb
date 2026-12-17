@@ -1,40 +1,30 @@
-﻿Imports System.Math
-
+﻿''' <summary>
+''' One rectangular area, in mm.
+''' </summary>
 Public Class Area
-    Private _w As Double
-    Private _h As Double
+    ''' <summary>
+    ''' Width (mm).
+    ''' </summary>
+    Public Property W As Decimal
 
-    Public Property W As Double
-        Get
-            Return _w
-        End Get
-        Set(value As Double)
-            _w = value
-        End Set
-    End Property
-
-    Public Property H As Double
-        Get
-            Return _h
-        End Get
-        Set(value As Double)
-            _h = value
-        End Set
-    End Property
+    ''' <summary>
+    ''' Height (mm).
+    ''' </summary>
+    Public Property H As Decimal
 
     ''' <summary>
     ''' Calculate perimeter.
     ''' </summary>
-    ''' <returns>Perimeter of area.</returns>
-    Public Function PArea()
-        Return Ceiling((_w + _h) * 2 / Pow(10, 3))
+    ''' <returns>Perimeter of area (m), rounded up.</returns>
+    Public Function PArea() As Decimal
+        Return Perimeter(W, H)
     End Function
 
     ''' <summary>
     ''' Calculate superficies.
     ''' </summary>
-    ''' <returns>Superficies of area.</returns>
-    Public Function SArea()
-        Return Ceiling(_w * _h / Pow(10, 6))
+    ''' <returns>Superficies of area (m²), rounded up.</returns>
+    Public Function SArea() As Decimal
+        Return Superficies(W, H)
     End Function
 End Class

@@ -143,11 +143,11 @@ Namespace My.Resources
         End Property
         
         '''<summary>
-        '''  Looks up a localized string similar to https://www.google.com/.
+        '''  Looks up a localized string similar to https://raw.githubusercontent.com/Tynab/Tynab/main/sha/Yamabiko%20Block.
         '''</summary>
-        Friend ReadOnly Property link_base() As String
+        Friend ReadOnly Property link_sha() As String
             Get
-                Return ResourceManager.GetString("link_base", resourceCulture)
+                Return ResourceManager.GetString("link_sha", resourceCulture)
             End Get
         End Property
         
